@@ -19,4 +19,4 @@ FILE OWNERSHIP
 
 SECURITY
 - The original .env contained an API credential. Its value has been replaced with a placeholder in this package.
-- Never commit or share real API keys. Add your own key locally to .env.
+- Never commit or share real API keys. Add your own key locally to .env .
