@@ -1,0 +1,507 @@
+{
+  "pagination": {
+    "limit": 10,
+    "offset": 0,
+    "count": 10,
+    "total": 10000
+  },
+  "data": [
+    {
+      "flight_date": "2026-10-10",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Auckland International",
+        "timezone": "Pacific/Auckland",
+        "iata": "AKL",
+        "icao": "NZAA",
+        "terminal": "I",
+        "gate": "3",
+        "delay": null,
+        "scheduled": "2026-10-10T00:55:00+00:00",
+        "estimated": "2026-10-10T00:55:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Singapore Changi",
+        "timezone": "Asia/Singapore",
+        "iata": "SIN",
+        "icao": "WSSS",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-10T06:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air New Zealand",
+        "iata": "NZ",
+        "icao": "ANZ"
+      },
+      "flight": {
+        "number": "282",
+        "iata": "NZ282",
+        "icao": "ANZ282",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "C820F2"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T09:00:00+00:00",
+        "estimated": "2026-10-09T09:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T09:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Santos Dumont",
+        "timezone": "America/Sao_Paulo",
+        "iata": "SDU",
+        "icao": "SBRJ",
+        "terminal": null,
+        "gate": null,
+        "baggage": "04",
+        "scheduled": "2026-10-09T09:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "GOL",
+        "iata": "G3",
+        "icao": "GLO"
+      },
+      "flight": {
+        "number": "1010",
+        "iata": "G31010",
+        "icao": "GLO1010",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T09:00:00+00:00",
+        "estimated": "2026-10-09T09:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T09:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Santos Dumont",
+        "timezone": "America/Sao_Paulo",
+        "iata": "SDU",
+        "icao": "SBRJ",
+        "terminal": null,
+        "gate": null,
+        "baggage": "03",
+        "scheduled": "2026-10-09T10:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Azul",
+        "iata": "AD",
+        "icao": "AZU"
+      },
+      "flight": {
+        "number": "4231",
+        "iata": "AD4231",
+        "icao": "AZU4231",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E4910C"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T09:00:00+00:00",
+        "estimated": "2026-10-09T09:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T09:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Guararapes International",
+        "timezone": "America/Recife",
+        "iata": "REC",
+        "icao": "SBRF",
+        "terminal": "T1",
+        "gate": "S02",
+        "baggage": null,
+        "scheduled": "2026-10-09T12:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Azul",
+        "iata": "AD",
+        "icao": "AZU"
+      },
+      "flight": {
+        "number": "4004",
+        "iata": "AD4004",
+        "icao": "AZU4004",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E49D22"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": "1",
+        "gate": null,
+        "delay": 15,
+        "scheduled": "2026-10-09T08:55:00+00:00",
+        "estimated": "2026-10-09T08:55:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T09:10:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "International Airport Marechal Rondon",
+        "timezone": "America/Cuiaba",
+        "iata": "CGB",
+        "icao": "SBCY",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T10:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "3030",
+        "iata": "LA3030",
+        "icao": "LAN3030",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48519"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T08:55:00+00:00",
+        "estimated": "2026-10-09T08:55:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T08:55:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Navegantes",
+        "timezone": "America/Sao_Paulo",
+        "iata": "NVT",
+        "icao": "SBNF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T10:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "GOL",
+        "iata": "G3",
+        "icao": "GLO"
+      },
+      "flight": {
+        "number": "1214",
+        "iata": "G31214",
+        "icao": "GLO1214",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T08:55:00+00:00",
+        "estimated": "2026-10-09T08:55:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T08:55:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Tancredo Neves International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CNF",
+        "icao": "SBCF",
+        "terminal": null,
+        "gate": "101",
+        "baggage": null,
+        "scheduled": "2026-10-09T10:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Azul",
+        "iata": "AD",
+        "icao": "AZU"
+      },
+      "flight": {
+        "number": "6020",
+        "iata": "AD6020",
+        "icao": "AZU6020",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48BF7"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T08:50:00+00:00",
+        "estimated": "2026-10-09T08:50:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T08:50:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Afonso Pena International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CWB",
+        "icao": "SBCT",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T09:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "GOL",
+        "iata": "G3",
+        "icao": "GLO"
+      },
+      "flight": {
+        "number": "1106",
+        "iata": "G31106",
+        "icao": "GLO1106",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T08:50:00+00:00",
+        "estimated": "2026-10-09T08:50:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T08:50:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Afonso Pena International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CWB",
+        "icao": "SBCT",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T09:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Aerolineas Argentinas",
+        "iata": "AR",
+        "icao": "ARG"
+      },
+      "flight": {
+        "number": "7409",
+        "iata": "AR7409",
+        "icao": "ARG7409",
+        "codeshared": {
+          "airline_name": "gol",
+          "airline_iata": "g3",
+          "airline_icao": "glo",
+          "flight_number": "1106",
+          "flight_iata": "g31106",
+          "flight_icao": "glo1106"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Congonhas International Airport",
+        "timezone": "America/Sao_Paulo",
+        "iata": "CGH",
+        "icao": "SBSP",
+        "terminal": "1",
+        "gate": null,
+        "delay": 15,
+        "scheduled": "2026-10-09T08:35:00+00:00",
+        "estimated": "2026-10-09T08:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T08:50:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Salgado Filho",
+        "timezone": "America/Sao_Paulo",
+        "iata": "POA",
+        "icao": "SBPA",
+        "terminal": "1",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T10:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LATAM Airlines",
+        "iata": "LA",
+        "icao": "LAN"
+      },
+      "flight": {
+        "number": "3150",
+        "iata": "LA3150",
+        "icao": "LAN3150",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "E48045"
+      },
+      "live": null
+    }
+  ]
+}

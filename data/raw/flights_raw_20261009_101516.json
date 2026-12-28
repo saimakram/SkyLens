@@ -1,0 +1,5091 @@
+{
+  "pagination": {
+    "limit": 100,
+    "offset": 0,
+    "count": 100,
+    "total": 10000
+  },
+  "data": [
+    {
+      "flight_date": "2026-10-10",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Auckland International",
+        "timezone": "Pacific/Auckland",
+        "iata": "AKL",
+        "icao": "NZAA",
+        "terminal": "I",
+        "gate": "3",
+        "delay": null,
+        "scheduled": "2026-10-10T00:55:00+00:00",
+        "estimated": "2026-10-10T00:55:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Singapore Changi",
+        "timezone": "Asia/Singapore",
+        "iata": "SIN",
+        "icao": "WSSS",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-10T06:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air New Zealand",
+        "iata": "NZ",
+        "icao": "ANZ"
+      },
+      "flight": {
+        "number": "282",
+        "iata": "NZ282",
+        "icao": "ANZ282",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "C820F2"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Kzyl-Orda",
+        "timezone": "Asia/Qyzylorda",
+        "iata": "KZO",
+        "icao": "UAOO",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T14:30:00+00:00",
+        "estimated": "2026-10-09T14:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": null,
+        "timezone": null,
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T16:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "VietJet Qazaqstan",
+        "iata": "IQ",
+        "icao": "QAZ"
+      },
+      "flight": {
+        "number": "424",
+        "iata": "IQ424",
+        "icao": "QAZ424",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Kzyl-Orda",
+        "timezone": "Asia/Qyzylorda",
+        "iata": "KZO",
+        "icao": "UAOO",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T14:30:00+00:00",
+        "estimated": "2026-10-09T14:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": null,
+        "timezone": null,
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T16:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "vietjet qazaqstan",
+        "iata": "H1",
+        "icao": "H1"
+      },
+      "flight": {
+        "number": "9606",
+        "iata": "H19606",
+        "icao": "H19606",
+        "codeshared": {
+          "airline_name": "vietjet qazaqstan",
+          "airline_iata": "iq",
+          "airline_icao": "qaz",
+          "flight_number": "424",
+          "flight_iata": "iq424",
+          "flight_icao": "qaz424"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Nanjing Lukou International Airport",
+        "timezone": "Asia/Shanghai",
+        "iata": "NKG",
+        "icao": "ZSNJ",
+        "terminal": "1",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:10:00+00:00",
+        "estimated": "2026-10-09T17:10:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:10:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": null,
+        "baggage": "6",
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Express Airlines",
+        "iata": "G5",
+        "icao": "HXA"
+      },
+      "flight": {
+        "number": "5122",
+        "iata": "G55122",
+        "icao": "HXA5122",
+        "codeshared": {
+          "airline_name": "hainan airlines",
+          "airline_iata": "hu",
+          "airline_icao": "chh",
+          "flight_number": "7854",
+          "flight_iata": "hu7854",
+          "flight_icao": "chh7854"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "7820FC"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Hainan Airlines",
+        "iata": "HU",
+        "icao": "CHH"
+      },
+      "flight": {
+        "number": "1104",
+        "iata": "HU1104",
+        "icao": "CHH1104",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Xiamen Air",
+        "iata": "MF",
+        "icao": "CXA"
+      },
+      "flight": {
+        "number": "4134",
+        "iata": "MF4134",
+        "icao": "CXA4134",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Sichuan Airlines",
+        "iata": "3U",
+        "icao": "CSC"
+      },
+      "flight": {
+        "number": "4120",
+        "iata": "3U4120",
+        "icao": "CSC4120",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Loong Air",
+        "iata": "GJ",
+        "icao": "CDC"
+      },
+      "flight": {
+        "number": "5698",
+        "iata": "GJ5698",
+        "icao": "CDC5698",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Eastern Airlines",
+        "iata": "MU",
+        "icao": "CES"
+      },
+      "flight": {
+        "number": "4499",
+        "iata": "MU4499",
+        "icao": "CES4499",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air China",
+        "iata": "CA",
+        "icao": "CCA"
+      },
+      "flight": {
+        "number": "9092",
+        "iata": "CA9092",
+        "icao": "CCA9092",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Shandong Airlines",
+        "iata": "SC",
+        "icao": "CDG"
+      },
+      "flight": {
+        "number": "3806",
+        "iata": "SC3806",
+        "icao": "CDG3806",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": "221",
+        "delay": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "estimated": "2026-10-09T18:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Shenzhen Airlines",
+        "iata": "ZH",
+        "icao": "CSZ"
+      },
+      "flight": {
+        "number": "2430",
+        "iata": "ZH2430",
+        "icao": "CSZ2430",
+        "codeshared": {
+          "airline_name": "china express airlines",
+          "airline_iata": "g5",
+          "airline_icao": "hxa",
+          "flight_number": "4318",
+          "flight_iata": "g54318",
+          "flight_icao": "hxa4318"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78194B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Changchun",
+        "timezone": "Asia/Shanghai",
+        "iata": "CGQ",
+        "icao": "ZYCC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:05:00+00:00",
+        "estimated": "2026-10-09T17:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Express Airlines",
+        "iata": "G5",
+        "icao": "HXA"
+      },
+      "flight": {
+        "number": "6240",
+        "iata": "G56240",
+        "icao": "HXA6240",
+        "codeshared": {
+          "airline_name": "sichuan airlines",
+          "airline_iata": "3u",
+          "airline_icao": "csc",
+          "flight_number": "8276",
+          "flight_iata": "3u8276",
+          "flight_icao": "csc8276"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Changchun",
+        "timezone": "Asia/Shanghai",
+        "iata": "CGQ",
+        "icao": "ZYCC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:05:00+00:00",
+        "estimated": "2026-10-09T17:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Xiamen Air",
+        "iata": "MF",
+        "icao": "CXA"
+      },
+      "flight": {
+        "number": "4930",
+        "iata": "MF4930",
+        "icao": "CXA4930",
+        "codeshared": {
+          "airline_name": "sichuan airlines",
+          "airline_iata": "3u",
+          "airline_icao": "csc",
+          "flight_number": "8276",
+          "flight_iata": "3u8276",
+          "flight_icao": "csc8276"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Changchun",
+        "timezone": "Asia/Shanghai",
+        "iata": "CGQ",
+        "icao": "ZYCC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:05:00+00:00",
+        "estimated": "2026-10-09T17:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Loong Air",
+        "iata": "GJ",
+        "icao": "CDC"
+      },
+      "flight": {
+        "number": "3400",
+        "iata": "GJ3400",
+        "icao": "CDC3400",
+        "codeshared": {
+          "airline_name": "sichuan airlines",
+          "airline_iata": "3u",
+          "airline_icao": "csc",
+          "flight_number": "8276",
+          "flight_iata": "3u8276",
+          "flight_icao": "csc8276"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Changchun",
+        "timezone": "Asia/Shanghai",
+        "iata": "CGQ",
+        "icao": "ZYCC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:05:00+00:00",
+        "estimated": "2026-10-09T17:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Linfen Qiaoli Airport",
+        "timezone": null,
+        "iata": "LFQ",
+        "icao": "ZBLF",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Southern Airlines",
+        "iata": "CZ",
+        "icao": "CSN"
+      },
+      "flight": {
+        "number": "9020",
+        "iata": "CZ9020",
+        "icao": "CSN9020",
+        "codeshared": {
+          "airline_name": "sichuan airlines",
+          "airline_iata": "3u",
+          "airline_icao": "csc",
+          "flight_number": "8276",
+          "flight_iata": "3u8276",
+          "flight_icao": "csc8276"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:00:00+00:00",
+        "estimated": "2026-10-09T17:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Kostanay",
+        "timezone": "Asia/Almaty",
+        "iata": "KSN",
+        "icao": "UAUU",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "VietJet Qazaqstan",
+        "iata": "IQ",
+        "icao": "QAZ"
+      },
+      "flight": {
+        "number": "367",
+        "iata": "IQ367",
+        "icao": "QAZ367",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:00:00+00:00",
+        "estimated": "2026-10-09T17:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Kostanay",
+        "timezone": "Asia/Almaty",
+        "iata": "KSN",
+        "icao": "UAUU",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:35:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "vietjet qazaqstan",
+        "iata": "H1",
+        "icao": "H1"
+      },
+      "flight": {
+        "number": "9558",
+        "iata": "H19558",
+        "icao": "H19558",
+        "codeshared": {
+          "airline_name": "vietjet qazaqstan",
+          "airline_iata": "iq",
+          "airline_icao": "qaz",
+          "flight_number": "367",
+          "flight_iata": "iq367",
+          "flight_icao": "qaz367"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T16:50:00+00:00",
+        "estimated": "2026-10-09T16:50:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Almaty",
+        "timezone": "Asia/Almaty",
+        "iata": "ALA",
+        "icao": "UAAA",
+        "terminal": "1",
+        "gate": null,
+        "baggage": "2",
+        "scheduled": "2026-10-09T18:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "FlyArystan",
+        "iata": "FS",
+        "icao": "AYN"
+      },
+      "flight": {
+        "number": "7062",
+        "iata": "FS7062",
+        "icao": "AYN7062",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T16:50:00+00:00",
+        "estimated": "2026-10-09T16:50:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Almaty",
+        "timezone": "Asia/Almaty",
+        "iata": "ALA",
+        "icao": "UAAA",
+        "terminal": "1",
+        "gate": null,
+        "baggage": "2",
+        "scheduled": "2026-10-09T18:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "flyarystan",
+        "iata": "X1",
+        "icao": "X1"
+      },
+      "flight": {
+        "number": "7390",
+        "iata": "X17390",
+        "icao": "X17390",
+        "codeshared": {
+          "airline_name": "flyarystan",
+          "airline_iata": "fs",
+          "airline_icao": "ayn",
+          "flight_number": "7062",
+          "flight_iata": "fs7062",
+          "flight_icao": "ayn7062"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T16:25:00+00:00",
+        "estimated": "2026-10-09T16:25:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T16:25:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Almaty",
+        "timezone": "Asia/Almaty",
+        "iata": "ALA",
+        "icao": "UAAA",
+        "terminal": "1",
+        "gate": null,
+        "baggage": "2",
+        "scheduled": "2026-10-09T18:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "SCAT",
+        "iata": "DV",
+        "icao": "VSV"
+      },
+      "flight": {
+        "number": "714",
+        "iata": "DV714",
+        "icao": "VSV714",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T16:20:00+00:00",
+        "estimated": "2026-10-09T16:20:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Ust-kamenogorsk",
+        "timezone": "Asia/Almaty",
+        "iata": "UKK",
+        "icao": "UASK",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "FlyArystan",
+        "iata": "FS",
+        "icao": "AYN"
+      },
+      "flight": {
+        "number": "7371",
+        "iata": "FS7371",
+        "icao": "AYN7371",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T16:15:00+00:00",
+        "estimated": "2026-10-09T16:15:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Almaty",
+        "timezone": "Asia/Almaty",
+        "iata": "ALA",
+        "icao": "UAAA",
+        "terminal": "1",
+        "gate": null,
+        "baggage": "3",
+        "scheduled": "2026-10-09T18:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air Astana",
+        "iata": "KC",
+        "icao": "KZR"
+      },
+      "flight": {
+        "number": "618",
+        "iata": "KC618",
+        "icao": "KZR618",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Astana",
+        "timezone": "Asia/Almaty",
+        "iata": "NQZ",
+        "icao": "UACC",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T16:10:00+00:00",
+        "estimated": "2026-10-09T16:10:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T16:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Almaty",
+        "timezone": "Asia/Almaty",
+        "iata": "ALA",
+        "icao": "UAAA",
+        "terminal": "1",
+        "gate": null,
+        "baggage": "1",
+        "scheduled": "2026-10-09T18:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air Astana",
+        "iata": "KC",
+        "icao": "KZR"
+      },
+      "flight": {
+        "number": "642",
+        "iata": "KC642",
+        "icao": "KZR642",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "C41",
+        "delay": 0,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T20:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Tianjin Binhai International",
+        "timezone": "Asia/Shanghai",
+        "iata": "TSN",
+        "icao": "ZBTJ",
+        "terminal": "2",
+        "gate": null,
+        "baggage": "9",
+        "scheduled": "2026-10-09T22:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Eastern Airlines",
+        "iata": "MU",
+        "icao": "CES"
+      },
+      "flight": {
+        "number": "6263",
+        "iata": "MU6263",
+        "icao": "CES6263",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780853"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "A5",
+        "delay": 0,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T20:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Kunming",
+        "timezone": "Asia/Shanghai",
+        "iata": "KMG",
+        "icao": "ZPPP",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Eastern Airlines",
+        "iata": "MU",
+        "icao": "CES"
+      },
+      "flight": {
+        "number": "893",
+        "iata": "MU893",
+        "icao": "CES893",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781F7E"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "C50",
+        "delay": 0,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "estimated": "2026-10-09T19:55:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:55:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Hangzhou",
+        "timezone": "Asia/Shanghai",
+        "iata": "HGH",
+        "icao": "ZSHC",
+        "terminal": "3",
+        "gate": null,
+        "baggage": "B12",
+        "scheduled": "2026-10-09T22:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Xiamen Air",
+        "iata": "MF",
+        "icao": "CXA"
+      },
+      "flight": {
+        "number": "8204",
+        "iata": "MF8204",
+        "icao": "CXA8204",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78143B"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "C53",
+        "delay": 0,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "estimated": "2026-10-09T19:55:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:55:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Kunming",
+        "timezone": "Asia/Shanghai",
+        "iata": "KMG",
+        "icao": "ZPPP",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Eastern Airlines",
+        "iata": "MU",
+        "icao": "CES"
+      },
+      "flight": {
+        "number": "9670",
+        "iata": "MU9670",
+        "icao": "CES9670",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780E84"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "C42",
+        "delay": 0,
+        "scheduled": "2026-10-09T19:50:00+00:00",
+        "estimated": "2026-10-09T19:50:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:50:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Beijing Daxing International Airport",
+        "timezone": "+8",
+        "iata": "PKX",
+        "icao": "ZBAD",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Eastern Airlines",
+        "iata": "MU",
+        "icao": "CES"
+      },
+      "flight": {
+        "number": "6940",
+        "iata": "MU6940",
+        "icao": "CES6940",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780460"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": null,
+        "gate": "B32",
+        "delay": 65,
+        "scheduled": "2026-10-09T19:45:00+00:00",
+        "estimated": "2026-10-09T19:45:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T20:50:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Shanghai Pudong International",
+        "timezone": "Asia/Shanghai",
+        "iata": "PVG",
+        "icao": "ZSPD",
+        "terminal": "2",
+        "gate": null,
+        "baggage": "41",
+        "scheduled": "2026-10-09T22:50:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Spring Airlines",
+        "iata": "9C",
+        "icao": "CQH"
+      },
+      "flight": {
+        "number": "6464",
+        "iata": "9C6464",
+        "icao": "CQH6464",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "B17",
+        "delay": null,
+        "scheduled": "2026-10-09T19:45:00+00:00",
+        "estimated": "2026-10-09T19:45:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Longnan Chengzhou Airport",
+        "timezone": null,
+        "iata": "LNL",
+        "icao": "ZLLN",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Juneyao Air",
+        "iata": "HO",
+        "icao": "DKH"
+      },
+      "flight": {
+        "number": "1108",
+        "iata": "HO1108",
+        "icao": "DKH1108",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78095E"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "B11",
+        "delay": null,
+        "scheduled": "2026-10-09T19:40:00+00:00",
+        "estimated": "2026-10-09T19:40:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Qingyang",
+        "timezone": "Asia/Shanghai",
+        "iata": "IQN",
+        "icao": "ZLQY",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "GX Airlines",
+        "iata": "GX",
+        "icao": "CBG"
+      },
+      "flight": {
+        "number": "8890",
+        "iata": "GX8890",
+        "icao": "CBG8890",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "D64",
+        "delay": 0,
+        "scheduled": "2026-10-09T19:40:00+00:00",
+        "estimated": "2026-10-09T19:40:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:40:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Beijing Capital International",
+        "timezone": "Asia/Shanghai",
+        "iata": "PEK",
+        "icao": "ZBAA",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air China",
+        "iata": "CA",
+        "icao": "CCA"
+      },
+      "flight": {
+        "number": "1222",
+        "iata": "CA1222",
+        "icao": "CCA1222",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780911"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "B30",
+        "delay": null,
+        "scheduled": "2026-10-09T19:30:00+00:00",
+        "estimated": "2026-10-09T19:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Wuxi",
+        "timezone": "Asia/Shanghai",
+        "iata": "WUX",
+        "icao": "ZSWX",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": "10",
+        "scheduled": "2026-10-09T22:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Shenzhen Airlines",
+        "iata": "ZH",
+        "icao": "CSZ"
+      },
+      "flight": {
+        "number": "9556",
+        "iata": "ZH9556",
+        "icao": "CSZ9556",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "7803B6"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "B27",
+        "delay": null,
+        "scheduled": "2026-10-09T19:30:00+00:00",
+        "estimated": "2026-10-09T19:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": null,
+        "timezone": null,
+        "iata": "JNH",
+        "icao": "ZSJX",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Loong Air",
+        "iata": "GJ",
+        "icao": "CDC"
+      },
+      "flight": {
+        "number": "8190",
+        "iata": "GJ8190",
+        "icao": "CDC8190",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "782306"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "C54",
+        "delay": null,
+        "scheduled": "2026-10-09T19:25:00+00:00",
+        "estimated": "2026-10-09T19:25:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Beijing Daxing International Airport",
+        "timezone": "+8",
+        "iata": "PKX",
+        "icao": "ZBAD",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:40:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China United Airlines",
+        "iata": "KN",
+        "icao": "CUA"
+      },
+      "flight": {
+        "number": "5622",
+        "iata": "KN5622",
+        "icao": "CUA5622",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780F53"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Lanzhou Zhongchuan Airport",
+        "timezone": null,
+        "iata": "LHW",
+        "icao": "ZLLL",
+        "terminal": "T3",
+        "gate": "B13",
+        "delay": null,
+        "scheduled": "2026-10-09T19:10:00+00:00",
+        "estimated": "2026-10-09T19:10:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": null,
+        "timezone": null,
+        "iata": "URC",
+        "icao": "ZWWW",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Urumqi Air",
+        "iata": "UQ",
+        "icao": "CUH"
+      },
+      "flight": {
+        "number": "2526",
+        "iata": "UQ2526",
+        "icao": "CUH2526",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "78104E"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Kooddoo Airport",
+        "timezone": null,
+        "iata": "GKK",
+        "icao": "VRMO",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:00:00+00:00",
+        "estimated": "2026-10-09T17:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Malé International Airport",
+        "timezone": "Indian/Maldives",
+        "iata": "MLE",
+        "icao": "VRMM",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Maldivian",
+        "iata": "Q2",
+        "icao": "DQA"
+      },
+      "flight": {
+        "number": "265",
+        "iata": "Q2265",
+        "icao": "DQA265",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Turkish Airlines",
+        "iata": "TK",
+        "icao": "THY"
+      },
+      "flight": {
+        "number": "7619",
+        "iata": "TK7619",
+        "icao": "THY7619",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Thai Airways",
+        "iata": "TG",
+        "icao": "THA"
+      },
+      "flight": {
+        "number": "7064",
+        "iata": "TG7064",
+        "icao": "THA7064",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Qatar Airways",
+        "iata": "QR",
+        "icao": "QTR"
+      },
+      "flight": {
+        "number": "4359",
+        "iata": "QR4359",
+        "icao": "QTR4359",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Qantas",
+        "iata": "QF",
+        "icao": "QFA"
+      },
+      "flight": {
+        "number": "3463",
+        "iata": "QF3463",
+        "icao": "QFA3463",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Philippine Airlines",
+        "iata": "PR",
+        "icao": "PAL"
+      },
+      "flight": {
+        "number": "3773",
+        "iata": "PR3773",
+        "icao": "PAL3773",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Austrian Airlines",
+        "iata": "OS",
+        "icao": "AUA"
+      },
+      "flight": {
+        "number": "8691",
+        "iata": "OS8691",
+        "icao": "AUA8691",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "El Al",
+        "iata": "LY",
+        "icao": "ELY"
+      },
+      "flight": {
+        "number": "8467",
+        "iata": "LY8467",
+        "icao": "ELY8467",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Swiss",
+        "iata": "LX",
+        "icao": "SWR"
+      },
+      "flight": {
+        "number": "4162",
+        "iata": "LX4162",
+        "icao": "SWR4162",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Lufthansa",
+        "iata": "LH",
+        "icao": "DLH"
+      },
+      "flight": {
+        "number": "4622",
+        "iata": "LH4622",
+        "icao": "DLH4622",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "KLM",
+        "iata": "KL",
+        "icao": "KLM"
+      },
+      "flight": {
+        "number": "3738",
+        "iata": "KL3738",
+        "icao": "KLM3738",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Japan Airlines",
+        "iata": "JL",
+        "icao": "JTL"
+      },
+      "flight": {
+        "number": "5965",
+        "iata": "JL5965",
+        "icao": "JTL5965",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Garuda Indonesia",
+        "iata": "GA",
+        "icao": "GIA"
+      },
+      "flight": {
+        "number": "9200",
+        "iata": "GA9200",
+        "icao": "GIA9200",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Etihad Airways",
+        "iata": "EY",
+        "icao": "ETD"
+      },
+      "flight": {
+        "number": "7752",
+        "iata": "EY7752",
+        "icao": "ETD7752",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Suvarnabhumi International",
+        "timezone": "Asia/Bangkok",
+        "iata": "BKK",
+        "icao": "VTBS",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "estimated": "2026-10-09T17:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T17:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "British Airways",
+        "iata": "BA",
+        "icao": "BAW"
+      },
+      "flight": {
+        "number": "2190",
+        "iata": "BA2190",
+        "icao": "BAW2190",
+        "codeshared": {
+          "airline_name": "bangkok airways",
+          "airline_iata": "pg",
+          "airline_icao": "bkp",
+          "flight_number": "907",
+          "flight_iata": "pg907",
+          "flight_icao": "bkp907"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tan Son Nhat International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "SGN",
+        "icao": "VVTS",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:15:00+00:00",
+        "estimated": "2026-10-09T17:15:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air Cambodia",
+        "iata": "K6",
+        "icao": "KHV"
+      },
+      "flight": {
+        "number": "3813",
+        "iata": "K63813",
+        "icao": "KHV3813",
+        "codeshared": {
+          "airline_name": "vietnam airlines",
+          "airline_iata": "vn",
+          "airline_icao": "hvn",
+          "flight_number": "813",
+          "flight_iata": "vn813",
+          "flight_icao": "hvn813"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "8880C6"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Tan Son Nhat International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "SGN",
+        "icao": "VVTS",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T17:15:00+00:00",
+        "estimated": "2026-10-09T17:15:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T18:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air France",
+        "iata": "AF",
+        "icao": "AFR"
+      },
+      "flight": {
+        "number": "5143",
+        "iata": "AF5143",
+        "icao": "AFR5143",
+        "codeshared": {
+          "airline_name": "vietnam airlines",
+          "airline_iata": "vn",
+          "airline_icao": "hvn",
+          "flight_number": "813",
+          "flight_iata": "vn813",
+          "flight_icao": "hvn813"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "8880C6"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T14:35:00+00:00",
+        "estimated": "2026-10-09T14:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Sabiha Gokcen",
+        "timezone": "Europe/Istanbul",
+        "iata": "SAW",
+        "icao": "LTFJ",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T16:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Pegasus",
+        "iata": "PC",
+        "icao": "PGT"
+      },
+      "flight": {
+        "number": "437",
+        "iata": "PC437",
+        "icao": "PGT437",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T14:35:00+00:00",
+        "estimated": "2026-10-09T14:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Frederic Chopin",
+        "timezone": "Europe/Warsaw",
+        "iata": "WAW",
+        "icao": "EPWA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T15:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "LOT",
+        "iata": "LO",
+        "icao": "LOT"
+      },
+      "flight": {
+        "number": "514",
+        "iata": "LO514",
+        "icao": "LOT514",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T14:35:00+00:00",
+        "estimated": "2026-10-09T14:35:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Frederic Chopin",
+        "timezone": "Europe/Warsaw",
+        "iata": "WAW",
+        "icao": "EPWA",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T15:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "TAP Air Portugal",
+        "iata": "TP",
+        "icao": "TAP"
+      },
+      "flight": {
+        "number": "7363",
+        "iata": "TP7363",
+        "icao": "TAP7363",
+        "codeshared": {
+          "airline_name": "lot",
+          "airline_iata": "lo",
+          "airline_icao": "lot",
+          "flight_number": "514",
+          "flight_iata": "lo514",
+          "flight_icao": "lot514"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 10,
+        "scheduled": "2026-10-09T14:30:00+00:00",
+        "estimated": "2026-10-09T14:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:40:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Alicante El Altet",
+        "timezone": "Europe/Madrid",
+        "iata": "ALC",
+        "icao": "LEAL",
+        "terminal": "N",
+        "gate": null,
+        "baggage": "21A",
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "SkyUp Airlines",
+        "iata": "U5",
+        "icao": "SEU"
+      },
+      "flight": {
+        "number": "413",
+        "iata": "U5413",
+        "icao": "SEU413",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "4D24B6"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 10,
+        "scheduled": "2026-10-09T14:30:00+00:00",
+        "estimated": "2026-10-09T14:30:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:40:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Alicante El Altet",
+        "timezone": "Europe/Madrid",
+        "iata": "ALC",
+        "icao": "LEAL",
+        "terminal": "N",
+        "gate": null,
+        "baggage": "21A",
+        "scheduled": "2026-10-09T17:35:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "skyup airlines",
+        "iata": "X1",
+        "icao": "X1"
+      },
+      "flight": {
+        "number": "2012",
+        "iata": "X12012",
+        "icao": "X12012",
+        "codeshared": {
+          "airline_name": "skyup airlines",
+          "airline_iata": "u5",
+          "airline_icao": "seu",
+          "flight_number": "413",
+          "flight_iata": "u5413",
+          "flight_icao": "seu413"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "4D24B6"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T14:25:00+00:00",
+        "estimated": "2026-10-09T14:25:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:25:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "M. R. Štefánika",
+        "timezone": "Europe/Bratislava",
+        "iata": "BTS",
+        "icao": "LZIB",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T15:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Wizz Air",
+        "iata": "W4",
+        "icao": "WMT"
+      },
+      "flight": {
+        "number": "3995",
+        "iata": "W43995",
+        "icao": "WMT3995",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "471FAC"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": "5",
+        "delay": 7,
+        "scheduled": "2026-10-09T14:25:00+00:00",
+        "estimated": "2026-10-09T14:25:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:32:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Frankfurt International Airport",
+        "timezone": "Europe/Berlin",
+        "iata": "FRA",
+        "icao": "EDDF",
+        "terminal": "1",
+        "gate": "C5",
+        "baggage": null,
+        "scheduled": "2026-10-09T16:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Lufthansa",
+        "iata": "LH",
+        "icao": "DLH"
+      },
+      "flight": {
+        "number": "1559",
+        "iata": "LH1559",
+        "icao": "DLH1559",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "3C6595"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 15,
+        "scheduled": "2026-10-09T14:20:00+00:00",
+        "estimated": "2026-10-09T14:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Marco Polo",
+        "timezone": "Europe/Rome",
+        "iata": "VCE",
+        "icao": "LIPZ",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T15:30:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "HiSky",
+        "iata": "H4",
+        "icao": "HYS"
+      },
+      "flight": {
+        "number": "491",
+        "iata": "H4491",
+        "icao": "HYS491",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "504E61"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "International Airport Chisinau",
+        "timezone": "Europe/Chisinau",
+        "iata": "RMO",
+        "icao": "LUKK",
+        "terminal": null,
+        "gate": null,
+        "delay": 15,
+        "scheduled": "2026-10-09T14:20:00+00:00",
+        "estimated": "2026-10-09T14:20:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T14:35:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Marco Polo",
+        "timezone": "Europe/Rome",
+        "iata": "VCE",
+        "icao": "LIPZ",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T15:30:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "hisky",
+        "iata": "A1",
+        "icao": "A1"
+      },
+      "flight": {
+        "number": "3325",
+        "iata": "A13325",
+        "icao": "A13325",
+        "codeshared": {
+          "airline_name": "hisky",
+          "airline_iata": "h4",
+          "airline_icao": "hys",
+          "flight_number": "491",
+          "flight_iata": "h4491",
+          "flight_icao": "hys491"
+        }
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "504E61"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:05:00+00:00",
+        "estimated": "2026-10-09T19:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Noibai International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "HAN",
+        "icao": "VVNB",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:50:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "VietJet Air",
+        "iata": "VJ",
+        "icao": "VJC"
+      },
+      "flight": {
+        "number": "914",
+        "iata": "VJ914",
+        "icao": "VJC914",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:05:00+00:00",
+        "estimated": "2026-10-09T19:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Noibai International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "HAN",
+        "icao": "VVNB",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:50:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Flexflight",
+        "iata": "W2",
+        "icao": "FXT"
+      },
+      "flight": {
+        "number": "4914",
+        "iata": "W24914",
+        "icao": "FXT4914",
+        "codeshared": {
+          "airline_name": "vietjet air",
+          "airline_iata": "vj",
+          "airline_icao": "vjc",
+          "flight_number": "914",
+          "flight_iata": "vj914",
+          "flight_icao": "vjc914"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:05:00+00:00",
+        "estimated": "2026-10-09T19:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Noibai International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "HAN",
+        "icao": "VVNB",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:50:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "vietjet air",
+        "iata": "A1",
+        "icao": "A1"
+      },
+      "flight": {
+        "number": "2914",
+        "iata": "A12914",
+        "icao": "A12914",
+        "codeshared": {
+          "airline_name": "vietjet air",
+          "airline_iata": "vj",
+          "airline_icao": "vjc",
+          "flight_number": "914",
+          "flight_iata": "vj914",
+          "flight_icao": "vjc914"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Siem Reap Angkor International Airport",
+        "timezone": "Asia/Phnom_Penh",
+        "iata": "SAI",
+        "icao": "VDSA",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:05:00+00:00",
+        "estimated": "2026-10-09T19:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Noibai International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "HAN",
+        "icao": "VVNB",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:50:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "vietjet air",
+        "iata": "H1",
+        "icao": "H1"
+      },
+      "flight": {
+        "number": "4054",
+        "iata": "H14054",
+        "icao": "H14054",
+        "codeshared": {
+          "airline_name": "vietjet air",
+          "airline_iata": "vj",
+          "airline_icao": "vjc",
+          "flight_number": "914",
+          "flight_iata": "vj914",
+          "flight_icao": "vjc914"
+        }
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "1",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T20:05:00+00:00",
+        "estimated": "2026-10-09T20:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Penang International",
+        "timezone": "Asia/Kuala_Lumpur",
+        "iata": "PEN",
+        "icao": "WMKP",
+        "terminal": null,
+        "gate": null,
+        "baggage": "A",
+        "scheduled": "2026-10-10T00:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Sichuan Airlines",
+        "iata": "3U",
+        "icao": "CSC"
+      },
+      "flight": {
+        "number": "3911",
+        "iata": "3U3911",
+        "icao": "CSC3911",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T20:05:00+00:00",
+        "estimated": "2026-10-09T20:05:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T20:05:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Zhuhai Airport",
+        "timezone": "Asia/Shanghai",
+        "iata": "ZUH",
+        "icao": "ZGSD",
+        "terminal": null,
+        "gate": null,
+        "baggage": "5",
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Southern Airlines",
+        "iata": "CZ",
+        "icao": "CSN"
+      },
+      "flight": {
+        "number": "3720",
+        "iata": "CZ3720",
+        "icao": "CSN3720",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T20:05:00+00:00",
+        "estimated": "2026-10-09T20:05:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Daguocun",
+        "timezone": "Asia/Shanghai",
+        "iata": "SJW",
+        "icao": "ZBSJ",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": "1",
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Hebei Airlines",
+        "iata": "NS",
+        "icao": "HBH"
+      },
+      "flight": {
+        "number": "3210",
+        "iata": "NS3210",
+        "icao": "HBH3210",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780BC5"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Beijing Daxing International Airport",
+        "timezone": "+8",
+        "iata": "PKX",
+        "icao": "ZBAD",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:40:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Hebei Airlines",
+        "iata": "NS",
+        "icao": "HBH"
+      },
+      "flight": {
+        "number": "8002",
+        "iata": "NS8002",
+        "icao": "HBH8002",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "7800E6"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Guangzhou Baiyun International",
+        "timezone": "Asia/Shanghai",
+        "iata": "CAN",
+        "icao": "ZGGG",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Capital Airlines",
+        "iata": "JD",
+        "icao": "CBJ"
+      },
+      "flight": {
+        "number": "5162",
+        "iata": "JD5162",
+        "icao": "CBJ5162",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781411"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Wuxi",
+        "timezone": "Asia/Shanghai",
+        "iata": "WUX",
+        "icao": "ZSWX",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": "8",
+        "scheduled": "2026-10-09T22:30:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Juneyao Air",
+        "iata": "HO",
+        "icao": "DKH"
+      },
+      "flight": {
+        "number": "2002",
+        "iata": "HO2002",
+        "icao": "DKH2002",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T20:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": null,
+        "timezone": null,
+        "iata": "URC",
+        "icao": "ZWWW",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T23:35:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Southern Airlines",
+        "iata": "CZ",
+        "icao": "CSN"
+      },
+      "flight": {
+        "number": "6944",
+        "iata": "CZ6944",
+        "icao": "CSN6944",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781508"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T20:00:00+00:00",
+        "estimated": "2026-10-09T20:00:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T20:00:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Shanghai Hongqiao International",
+        "timezone": "Asia/Shanghai",
+        "iata": "SHA",
+        "icao": "ZSSS",
+        "terminal": "1",
+        "gate": null,
+        "baggage": "8",
+        "scheduled": "2026-10-09T22:50:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Spring Airlines",
+        "iata": "9C",
+        "icao": "CQH"
+      },
+      "flight": {
+        "number": "8820",
+        "iata": "9C8820",
+        "icao": "CQH8820",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:55:00+00:00",
+        "estimated": "2026-10-09T19:55:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Fenghuang International (Phoenix International)",
+        "timezone": "Asia/Shanghai",
+        "iata": "SYX",
+        "icao": "ZJSY",
+        "terminal": "1",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:30:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Sichuan Airlines",
+        "iata": "3U",
+        "icao": "CSC"
+      },
+      "flight": {
+        "number": "6729",
+        "iata": "3U6729",
+        "icao": "CSC6729",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:50:00+00:00",
+        "estimated": "2026-10-09T19:50:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:50:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Changchun",
+        "timezone": "Asia/Shanghai",
+        "iata": "CGQ",
+        "icao": "ZYCC",
+        "terminal": "2",
+        "gate": null,
+        "baggage": "4",
+        "scheduled": "2026-10-09T23:40:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Southern Airlines",
+        "iata": "CZ",
+        "icao": "CSN"
+      },
+      "flight": {
+        "number": "5142",
+        "iata": "CZ5142",
+        "icao": "CSN5142",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "7814FB"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:45:00+00:00",
+        "estimated": "2026-10-09T19:45:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": null,
+        "timezone": null,
+        "iata": "NTG",
+        "icao": "ZSNT",
+        "terminal": "T3",
+        "gate": null,
+        "baggage": "4",
+        "scheduled": "2026-10-09T22:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Shenzhen Airlines",
+        "iata": "ZH",
+        "icao": "CSZ"
+      },
+      "flight": {
+        "number": "8676",
+        "iata": "ZH8676",
+        "icao": "CSZ8676",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780D67"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:45:00+00:00",
+        "estimated": "2026-10-09T19:45:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:45:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Yiwu",
+        "timezone": "Asia/Shanghai",
+        "iata": "YIW",
+        "icao": "ZSYW",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Southern Airlines",
+        "iata": "CZ",
+        "icao": "CSN"
+      },
+      "flight": {
+        "number": "5716",
+        "iata": "CZ5716",
+        "icao": "CSN5716",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "1",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:35:00+00:00",
+        "estimated": "2026-10-09T19:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Chiang Mai International",
+        "timezone": "Asia/Bangkok",
+        "iata": "CNX",
+        "icao": "VTCC",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Chengdu Airlines",
+        "iata": "EU",
+        "icao": "UEA"
+      },
+      "flight": {
+        "number": "2861",
+        "iata": "EU2861",
+        "icao": "UEA2861",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:35:00+00:00",
+        "estimated": "2026-10-09T19:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Nanjing Lukou International Airport",
+        "timezone": "Asia/Shanghai",
+        "iata": "NKG",
+        "icao": "ZSNJ",
+        "terminal": "1",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:05:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Juneyao Air",
+        "iata": "HO",
+        "icao": "DKH"
+      },
+      "flight": {
+        "number": "1696",
+        "iata": "HO1696",
+        "icao": "DKH1696",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781C87"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "1",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:35:00+00:00",
+        "estimated": "2026-10-09T19:35:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Tan Son Nhat International",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "iata": "SGN",
+        "icao": "VVTS",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Sichuan Airlines",
+        "iata": "3U",
+        "icao": "CSC"
+      },
+      "flight": {
+        "number": "3903",
+        "iata": "3U3903",
+        "icao": "CSC3903",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:30:00+00:00",
+        "estimated": "2026-10-09T19:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Shenzhen",
+        "timezone": "Asia/Shanghai",
+        "iata": "SZX",
+        "icao": "ZGSZ",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Donghai Airlines",
+        "iata": "DZ",
+        "icao": "EPA"
+      },
+      "flight": {
+        "number": "6240",
+        "iata": "DZ6240",
+        "icao": "EPA6240",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "7822CB"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:30:00+00:00",
+        "estimated": "2026-10-09T19:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Beijing Capital International",
+        "timezone": "Asia/Shanghai",
+        "iata": "PEK",
+        "icao": "ZBAA",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T22:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Hainan Airlines",
+        "iata": "HU",
+        "icao": "CHH"
+      },
+      "flight": {
+        "number": "7448",
+        "iata": "HU7448",
+        "icao": "CHH7448",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:30:00+00:00",
+        "estimated": "2026-10-09T19:30:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Ganzhou",
+        "timezone": "Asia/Shanghai",
+        "iata": "KOW",
+        "icao": "ZSGZ",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Sichuan Airlines",
+        "iata": "3U",
+        "icao": "CSC"
+      },
+      "flight": {
+        "number": "6947",
+        "iata": "3U6947",
+        "icao": "CSC6947",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:20:00+00:00",
+        "estimated": "2026-10-09T19:20:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Baotou",
+        "timezone": "Asia/Shanghai",
+        "iata": "BAV",
+        "icao": "ZBOW",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:30:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Chengdu Airlines",
+        "iata": "EU",
+        "icao": "UEA"
+      },
+      "flight": {
+        "number": "2209",
+        "iata": "EU2209",
+        "icao": "UEA2209",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781DC5"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "1",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:15:00+00:00",
+        "estimated": "2026-10-09T19:15:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Singapore Changi",
+        "timezone": "Asia/Singapore",
+        "iata": "SIN",
+        "icao": "WSSS",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-10T00:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Sichuan Airlines",
+        "iata": "3U",
+        "icao": "CSC"
+      },
+      "flight": {
+        "number": "3919",
+        "iata": "3U3919",
+        "icao": "CSC3919",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:15:00+00:00",
+        "estimated": "2026-10-09T19:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:15:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Guangzhou Baiyun International",
+        "timezone": "Asia/Shanghai",
+        "iata": "CAN",
+        "icao": "ZGGG",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:40:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Hainan Airlines",
+        "iata": "HU",
+        "icao": "CHH"
+      },
+      "flight": {
+        "number": "7252",
+        "iata": "HU7252",
+        "icao": "CHH7252",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "780CB3"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:15:00+00:00",
+        "estimated": "2026-10-09T19:15:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Shanghai Pudong International",
+        "timezone": "Asia/Shanghai",
+        "iata": "PVG",
+        "icao": "ZSPD",
+        "terminal": "2",
+        "gate": null,
+        "baggage": "44",
+        "scheduled": "2026-10-09T21:55:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Juneyao Air",
+        "iata": "HO",
+        "icao": "DKH"
+      },
+      "flight": {
+        "number": "1058",
+        "iata": "HO1058",
+        "icao": "DKH1058",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781929"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:15:00+00:00",
+        "estimated": "2026-10-09T19:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:15:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Hangzhou",
+        "timezone": "Asia/Shanghai",
+        "iata": "HGH",
+        "icao": "ZSHC",
+        "terminal": "4",
+        "gate": null,
+        "baggage": "23",
+        "scheduled": "2026-10-09T22:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air China",
+        "iata": "CA",
+        "icao": "CCA"
+      },
+      "flight": {
+        "number": "8340",
+        "iata": "CA8340",
+        "icao": "CCA8340",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:15:00+00:00",
+        "estimated": "2026-10-09T19:15:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:15:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Shanghai Pudong International",
+        "timezone": "Asia/Shanghai",
+        "iata": "PVG",
+        "icao": "ZSPD",
+        "terminal": "2",
+        "gate": null,
+        "baggage": "36",
+        "scheduled": "2026-10-09T22:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Air China",
+        "iata": "CA",
+        "icao": "CCA"
+      },
+      "flight": {
+        "number": "4591",
+        "iata": "CA4591",
+        "icao": "CCA4591",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:10:00+00:00",
+        "estimated": "2026-10-09T19:10:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:10:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Taiyuan",
+        "timezone": "Asia/Shanghai",
+        "iata": "TYN",
+        "icao": "ZBYN",
+        "terminal": "2",
+        "gate": null,
+        "baggage": "5",
+        "scheduled": "2026-10-09T21:15:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China Eastern Airlines",
+        "iata": "MU",
+        "icao": "CES"
+      },
+      "flight": {
+        "number": "9966",
+        "iata": "MU9966",
+        "icao": "CES9966",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781236"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:10:00+00:00",
+        "estimated": "2026-10-09T19:10:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Yulin",
+        "timezone": "Asia/Shanghai",
+        "iata": "UYN",
+        "icao": "ZLYL",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "China United Airlines",
+        "iata": "KN",
+        "icao": "CUA"
+      },
+      "flight": {
+        "number": "5101",
+        "iata": "KN5101",
+        "icao": "CUA5101",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:10:00+00:00",
+        "estimated": "2026-10-09T19:10:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Nanchang",
+        "timezone": "Asia/Shanghai",
+        "iata": "KHN",
+        "icao": "ZSCN",
+        "terminal": "T2",
+        "gate": null,
+        "baggage": "8",
+        "scheduled": "2026-10-09T21:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Jiangxi Air",
+        "iata": "RY",
+        "icao": "CJX"
+      },
+      "flight": {
+        "number": "6666",
+        "iata": "RY6666",
+        "icao": "CJX6666",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "781048"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Chengdu Tianfu International Airport",
+        "timezone": "Asia/Chongqing",
+        "iata": "TFU",
+        "icao": "ZUTF",
+        "terminal": "2",
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T19:10:00+00:00",
+        "estimated": "2026-10-09T19:10:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T19:10:00+00:00",
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Ruoqiang Loulan Airport ",
+        "timezone": null,
+        "iata": "RQA",
+        "icao": "ZWRQ",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T23:00:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Tianjin Airlines",
+        "iata": "GS",
+        "icao": "GCR"
+      },
+      "flight": {
+        "number": "7466",
+        "iata": "GS7466",
+        "icao": "GCR7466",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "active",
+      "departure": {
+        "airport": "New Ulaanbaator International Airport",
+        "timezone": null,
+        "iata": "UBN",
+        "icao": "ZMCK",
+        "terminal": null,
+        "gate": null,
+        "delay": 0,
+        "scheduled": "2026-10-09T12:30:00+00:00",
+        "estimated": "2026-10-09T12:30:00+00:00",
+        "actual": "2026-10-09T12:29:00+00:00",
+        "estimated_runway": "2026-10-09T12:29:00+00:00",
+        "actual_runway": "2026-10-09T12:29:00+00:00"
+      },
+      "arrival": {
+        "airport": "Moron",
+        "timezone": "Asia/Ulaanbaatar",
+        "iata": "MXV",
+        "icao": "ZMMN",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T14:00:00+00:00",
+        "delay": 0,
+        "estimated": "2026-10-09T13:53:00+00:00",
+        "actual": null,
+        "estimated_runway": "2026-10-09T13:53:00+00:00",
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Karun Airlines",
+        "iata": "NV",
+        "icao": "IRG"
+      },
+      "flight": {
+        "number": "7117",
+        "iata": "NV7117",
+        "icao": "IRG7117",
+        "codeshared": null
+      },
+      "aircraft": {
+        "registration": null,
+        "iata": null,
+        "icao": null,
+        "icao24": "68229C"
+      },
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Yogyakarta International Airport",
+        "timezone": null,
+        "iata": "YIA",
+        "icao": "WAHI",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T19:00:00+00:00",
+        "estimated": "2026-10-09T19:00:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Soekarno-Hatta International",
+        "timezone": "Asia/Jakarta",
+        "iata": "CGK",
+        "icao": "WIII",
+        "terminal": "2",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:10:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Super Air Jet",
+        "iata": "IU",
+        "icao": "SJV"
+      },
+      "flight": {
+        "number": "313",
+        "iata": "IU313",
+        "icao": "SJV313",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Yogyakarta International Airport",
+        "timezone": null,
+        "iata": "YIA",
+        "icao": "WAHI",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T18:55:00+00:00",
+        "estimated": "2026-10-09T18:55:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Sjamsudin Noor",
+        "timezone": "Asia/Makassar",
+        "iata": "BDJ",
+        "icao": "WAOO",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T21:25:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Super Air Jet",
+        "iata": "IU",
+        "icao": "SJV"
+      },
+      "flight": {
+        "number": "664",
+        "iata": "IU664",
+        "icao": "SJV664",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Yogyakarta International Airport",
+        "timezone": null,
+        "iata": "YIA",
+        "icao": "WAHI",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T18:20:00+00:00",
+        "estimated": "2026-10-09T18:20:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Soekarno-Hatta International",
+        "timezone": "Asia/Jakarta",
+        "iata": "CGK",
+        "icao": "WIII",
+        "terminal": "3",
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T19:45:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Garuda Indonesia",
+        "iata": "GA",
+        "icao": "GIA"
+      },
+      "flight": {
+        "number": "203",
+        "iata": "GA203",
+        "icao": "GIA203",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    },
+    {
+      "flight_date": "2026-10-09",
+      "flight_status": "scheduled",
+      "departure": {
+        "airport": "Yogyakarta International Airport",
+        "timezone": null,
+        "iata": "YIA",
+        "icao": "WAHI",
+        "terminal": null,
+        "gate": null,
+        "delay": null,
+        "scheduled": "2026-10-09T18:15:00+00:00",
+        "estimated": "2026-10-09T18:15:00+00:00",
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "arrival": {
+        "airport": "Sultan Syarif Kasim Ii",
+        "timezone": "Asia/Jakarta",
+        "iata": "PKU",
+        "icao": "WIBB",
+        "terminal": null,
+        "gate": null,
+        "baggage": null,
+        "scheduled": "2026-10-09T20:20:00+00:00",
+        "delay": null,
+        "estimated": null,
+        "actual": null,
+        "estimated_runway": null,
+        "actual_runway": null
+      },
+      "airline": {
+        "name": "Lion Air",
+        "iata": "JT",
+        "icao": "LNI"
+      },
+      "flight": {
+        "number": "276",
+        "iata": "JT276",
+        "icao": "LNI276",
+        "codeshared": null
+      },
+      "aircraft": null,
+      "live": null
+    }
+  ]
+}
