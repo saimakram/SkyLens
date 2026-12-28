@@ -1,3 +1,4 @@
+
 # SkyLens - Flight ETL and EDA web application
 
 SkyLens extracts real flight records from the **AviationStack** API, validates them with **Pydantic**, cleans and transforms them with **pandas**, loads them into a relational **SQLite** database, and runs structured **exploratory data analysis** on the stored data. The whole workflow is operated from a **React** web interface served by a **Flask** API. Live flight status (AviationStack), weather (Open-Meteo), airports, airlines, the route map, reports and exports from the original desktop version are kept.
@@ -152,3 +153,7 @@ Data sources and licences: see `data/reference/SOURCES.md` and `docs/API_PROVIDE
 | `GET /api/airlines/<iata>` | airline detail (routes, airports, status, delay buckets) |
 
 Browser test of the refresh behaviours (needs Playwright): run `python frontend/tests/e2e/mock_aviationstack.py`, start the server with `AVIATIONSTACK_API_KEY=x AVIATIONSTACK_BASE_URL=http://127.0.0.1:5099/v1`, then `node frontend/tests/e2e/refresh.cjs`.
+
+# SkyLens
+ SkyLens is a Python-based flight and airport analytics project that uses APIs, Pandas, Pydantic, and SQLite to extract, clean, validate, and store aviation data. It analyzes airline performance, airport activity, popular routes, and flight delays through EDA, statistical summaries, and visualizations.
+ f9f6bb3e30aa7eca56a69e88b6d20acee56687c9
