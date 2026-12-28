@@ -1,0 +1,9 @@
+# Versions below are the ones the test suite was run against; newer compatible releases should work.
+Flask>=3.1,<4
+pandas>=3.0,<4
+numpy>=2.2
+pydantic>=2.9,<3
+requests>=2.32
+python-dotenv>=1.0
+matplotlib>=3.9
+openpyxl>=3.1
